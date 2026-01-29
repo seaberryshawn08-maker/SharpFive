@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SharpFive Picks | Daily $5 Locks</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0f172a; color: white; font-family: 'Inter', sans-serif; }
+        .accent-text { color: #39FF14; }
+        .btn-green { background-color: #39FF14; color: black; font-weight: bold; transition: 0.3s; }
+        .btn-green:hover { background-color: #32e612; transform: scale(1.05); }
+        .card { background-color: #1e293b; border: 1px solid #334155; }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+    <header class="max-w-4xl mx-auto flex justify-between items-center py-6">
+        <h1 class="text-2xl font-bold tracking-tighter">SHARP<span class="accent-text">FIVE</span></h1>
+        <div class="text-sm font-medium text-slate-400">Picks live by 12PM EST</div>
+    </header>
+
+    <section class="max-w-4xl mx-auto text-center py-12">
+        <h2 class="text-5xl font-extrabold mb-4">Elite Picks. <span class="accent-text">Flat $5 Price.</span></h2>
+        <p class="text-slate-400 text-lg mb-8">Stop paying $200/mo for VIP "scams." Get data-backed locks for the price of a coffee.</p>
+        <a href="YOUR_PAYPAL_OR_CASHAPP_LINK_HERE" class="btn-green px-8 py-4 rounded-full text-xl inline-block">UNLOCK TONIGHT'S PICK — $5</a>
+    </section>
+
+    <section class="max-w-4xl mx-auto py-12">
+        <h3 class="text-xl font-bold mb-4 border-b border-slate-700 pb-2">Recent Premium Results</h3>
+        <div class="overflow-x-auto">
+            <table class="w-full text-left text-sm">
+                <thead>
+                    <tr class="text-slate-500">
+                        <th class="py-2">Date</th><th class="py-2">Matchup</th><th class="py-2">Pick</th><th class="py-2">Result</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-800">
+                    <tr><td class="py-3">Jan 28</td><td>Celtics vs. Hawks</td><td>Celtics -6.5</td><td class="text-green-400 font-bold">WIN</td></tr>
+                    <tr><td class="py-3">Jan 27</td><td>Clippers vs. Jazz</td><td>Clippers ML</td><td class="text-green-400 font-bold">WIN</td></tr>
+                    <tr><td class="py-3">Jan 26</td><td>Bruins vs. Rangers</td><td>Under 5.5</td><td class="text-red-400 font-bold">LOSS</td></tr>
+                    <tr><td class="py-3">Jan 25</td><td>Chiefs vs. Ravens</td><td>Chiefs ML</td><td class="text-green-400 font-bold">WIN</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="max-w-4xl mx-auto py-12 grid md:grid-cols-2 gap-6">
+        <div class="card p-6 rounded-xl">
+            <p class="italic text-slate-300">"Finally a capper who isn't a scammer. Up 12 units this month. $5 is a steal."</p>
+            <p class="mt-4 font-bold">— Mike D. ⭐⭐⭐⭐⭐</p>
+        </div>
+        <div class="card p-6 rounded-xl">
+            <p class="italic text-slate-300">"The write-ups are legit. They actually look at travel schedules and injury reports."</p>
+            <p class="mt-4 font-bold">— Sarah L. ⭐⭐⭐⭐⭐</p>
+        </div>
+    </section>
+
+    <footer class="max-w-4xl mx-auto text-center py-12 text-xs text-slate-500">
+        21+ Only. Gambling problem? Call 1-800-GAMBLER. For entertainment only.
+    </footer>
+</body>
+</html>
